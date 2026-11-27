@@ -1,0 +1,6 @@
+{
+  "accuracy": 0.7951,
+  "n_train": 11712,
+  "n_test": 2928,
+  "data": "data/raw/Tweets.csv"
+}
